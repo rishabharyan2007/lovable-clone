@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Layout</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body
+    class="min-h-screen flex flex-col bg-gradient-to-b from-slate-100 via-blue-200 to-pink-500 text-slate-900"
+  >
+    <nav
+      class="w-full max-w-7xl mx-auto px-6 py-4 flex items-center justify-between"
+    >
+      <div class="font-bold text-lg">Lovable</div>
+
+      <div class="flex items-center gap-6 text-sm text-slate-700">
+        <a>Solutions</a>
+        <a>Resources</a>
+        <a>Community</a>
+        <a>Enterprise</a>
+        <a>Pricing</a>
+        <a>Security</a>
+      </div>
+
+      <div class="flex items-center gap-3 text-sm">
+        <button class="px-4 py-2 rounded-lg bg-white/70">Log in</button>
+        <button class="px-4 py-2 rounded-lg bg-slate-900 text-white">
+          Get started
+        </button>
+      </div>
+    </nav>
+
+    <main
+      class="flex-1 flex flex-col items-center justify-center text-center px-4"
+    >
+      <h1 class="text-5xl font-bold mb-3">Build something Lovable</h1>
+      <p class="mb-8">
+        Bring a new product, internal tool, or entire company to life
+      </p>
+
+      <div
+        class="w-full max-w-2xl bg-white rounded-2xl p-4 h-28 flex flex-col justify-between shadow"
+      >
+        <input
+          type="text"
+          placeholder="Ask Lovable to create a web app that..."
+          class="w-full outline-none text-sm"
+        />
+        <div class="flex justify-between items-center">
+          <button class="w-7 h-7 rounded-full border">+</button>
+          <button class="px-3 py-1.5 rounded-lg text-xs">Build ↑</button>
+        </div>
+      </div>
+    </main>
+
+    <div
+      class="sticky bottom-4 self-end mr-4 mb-4 w-80 bg-white rounded-xl p-4 text-xs text-slate-600 shadow-lg"
+    >
+      <p class="mb-3">
+        We use cookies to enhance your development experience and keep your data
+        secure.
+        <a href="#" class="underline">Privacy Policy</a>
+        <a href="#" class="underline">Cookie Policy</a>
+      </p>
+      <div class="flex flex-col gap-2">
+        <button
+          class="w-full py-1.5 rounded bg-slate-100 font-medium text-slate-900"
+        >
+          OK
+        </button>
+        <button class="w-full py-1 text-slate-500">Manage preferences</button>
+      </div>
+    </div>
+  </body>
+</html>
